@@ -8,7 +8,7 @@ Launch the Firefox Docker container using the command below:
 docker run -d \
 --name=firefox-kiosk \
 -p 80:5800 \
--e FF_OPEN_URL="https://web.whatsapp.com" \
+-e FF_OPEN_URL="WEB_URL" \
 -e FF_KIOSK=1 \
 -v ~/firefox_data:/config:rw \
 --shm-size 2g \
